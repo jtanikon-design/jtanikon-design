@@ -51,9 +51,15 @@ Tech: React, JavaScript, CSS
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jtanikon-design&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="left">
+  <img src="https://img.shields.io/badge/GitHub-Active%20Developer-181717?style=for-the-badge&logo=github" alt="GitHub Developer"/>
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jtanikon-design&layout=compact&theme=tokyonight&hide_border=true)
+- 📌 Check out my repositories and projects.
+- 💻 Explore my open-source contributions.
+- 🚀 Follow my journey as a developer.
+
+[![GitHub](https://img.shields.io/badge/Visit_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jtanikon-design)
 
 ---
 
@@ -66,10 +72,16 @@ Tech: React, JavaScript, CSS
 - Building real-world software projects
 
 ---
-
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jtanikon-design)
+<p align="left">
+  <a href="https://github.com/jtanikon-design">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/jyothsna-tanikonda-76739b324/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 ---
 
 Building. Learning. Improving. One commit at a time. 🚀
