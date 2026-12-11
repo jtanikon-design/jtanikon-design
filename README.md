@@ -1,43 +1,58 @@
-Hey, I'm a Developer 👋
+<div align="center">
 
-Building digital experiences. Learning by creating. Growing through code.
+# Hello, I'm Jyothsna 👋
 
-I'm an aspiring Full-Stack Developer passionate about building modern web applications, exploring new technologies, and solving real-world problems through software.
+### Aspiring Full-Stack Developer
 
-- 🚀 Currently building LifeLedger — a personal finance management platform.
-- 💻 Interested in Full-Stack Web Development and Software Engineering.
-- 🌱 Continuously learning and improving my development skills.
-- 🎯 Focused on creating practical, user-friendly applications.
-- ⚡ I believe the best way to learn programming is by building projects.
+Building practical digital experiences through code, creativity and continuous learning.
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jtanikon-design)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jyothsna-tanikonda-76739b324/)
 
-## 🛠️ Tech Stack
-
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+</div>
 
 ---
 
-🚀 Featured Project
+## About Me
 
-LifeLedger — Personal Finance Management Platform
+I'm an aspiring Full-Stack Developer interested in building modern web applications and solving real-world problems through technology.
 
-A financial management application designed to help users track transactions, manage budgets, monitor financial goals, and understand their spending patterns.
+- 🚀 Currently developing **LifeLedger**, a personal finance management platform.
+- 💻 Interested in frontend and backend development.
+- 🌱 Continuously improving my programming and software engineering skills.
+- 🎯 Focused on building useful, user-friendly applications.
+- 📚 Exploring new technologies and development practices.
 
-Key features:
+---
 
+## Technical Skills
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Frameworks & Libraries**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+
+---
+
+## Featured Project
+
+### LifeLedger — Personal Finance Management Platform
+
+A personal finance application designed to help users manage their financial activities and understand their spending patterns.
+
+**Features**
 - Transaction management
 - Budget tracking
 - Financial analytics
@@ -45,43 +60,33 @@ Key features:
 - Financial goal management
 - Interactive dashboard
 
-Tech: React, JavaScript, CSS
+**Technologies:** React · JavaScript · CSS
+
+[Explore my GitHub repositories →](https://github.com/jtanikon-design?tab=repositories)
 
 ---
 
-## 📊 GitHub Statistics
+## Currently Learning
 
-<p align="left">
-  <img src="https://img.shields.io/badge/GitHub-Active%20Developer-181717?style=for-the-badge&logo=github" alt="GitHub Developer"/>
-</p>
-
-- 📌 Check out my repositories and projects.
-- 💻 Explore my open-source contributions.
-- 🚀 Follow my journey as a developer.
-
-[![GitHub](https://img.shields.io/badge/Visit_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jtanikon-design)
+- Advanced React Development
+- Backend Development
+- REST APIs
+- Database Management
+- Software Engineering
+- Artificial Intelligence
 
 ---
 
-🎯 Current Focus
+## GitHub Profile
 
-- Strengthening JavaScript fundamentals
-- Learning advanced React development
-- Exploring backend development
-- Understanding databases and APIs
-- Building real-world software projects
+[![GitHub Profile](https://img.shields.io/badge/Visit_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jtanikon-design)
 
 ---
-## 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://github.com/jtanikon-design">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/jyothsna-tanikonda-76739b324/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
----
+<div align="center">
 
-Building. Learning. Improving. One commit at a time. 🚀
+### Let's Build Something Meaningful.
+
+*Learning continuously. Building consistently. Growing every day.*
+
+</div>
